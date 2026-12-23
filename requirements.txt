@@ -1,5 +1,5 @@
 Babel==2.5.0
-certifi==2017.7.27.1
+certifi==2026.10.18
 chardet==3.0.4
 git+https://continuousintegration:cntintgre2017@code.cotidia.com/cotidia/account.git@a6bb3537b3e39a1175f2ff52cc364fc7ab228ac3
 git+https://continuousintegration:cntintgre2017@code.cotidia.com/cotidia/admin.git@0d8d673fe791db855c9019397c95d299633f353c
