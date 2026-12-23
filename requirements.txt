@@ -7,7 +7,7 @@ git+https://continuousintegration:cntintgre2017@code.cotidia.com/cotidia/core.gi
 git+https://continuousintegration:cntintgre2017@code.cotidia.com/cotidia/mail.git@38d43fc8baf2ad7b926b5da71cbc546e344d1b2b
 django-appconf==1.0.2
 django-betterforms==1.1.4
-django-filter==1.0.4
+django-filter==2.4.0
 django-form-utils==1.0.3
 django-formtools==2.0
 django-otp==0.4.1.1
